@@ -2,22 +2,22 @@ Tinymoe is an English-like programming language. But Tinymoe does not contain th
 
 This tutorial contains the following sections:
 * Run and Tinymoe Program (will be finished after a host program is built)
-* Hello, world!
-* Values, Symbols and Variables
-* Expressions and Statements
-* Manipulating Arrays
-* Phrases, Sentences and Blocks
-* Manipulating Functions
-* Types and Multiple Dispatching
-* Invoking External Function
-* Category
-* State and Continuation
-* Standard Library ---- if/else if/else
-* Standard Library ---- repeat/break/continue
-* Standard Library ---- try/else try/catch/finally/raise
-* Standard Library ---- named block/exit block
-* Standard Library ---- Coroutine
-* Standard Library ---- MISC
-* Walking through: Calculating Shapes
-* Walking through: Unit Test
-* Walking through: Yield Return
+* [Hello, world!](./Hello,-world!)
+* [Values, Symbols and Variables](./Values,-Symbols-and-Variables)
+* [Expressions and Statements](./Expressions-and-Statements)
+* [Manipulating Arrays](./Manipulating-Arrays)
+* [Phrases, Sentences and Blocks](./Phrases,-Sentences-and-Blocks)
+* [Manipulating Functions](./Manipulating-Functions)
+* [Types and Multiple Dispatching](./Types-and-Multiple-Dispatching)
+* [Invoking External Function](./Invoking-External-Function)
+* [Category](./Category)
+* [State and Continuation](./State-and-Continuation)
+* [Standard Library: if/else if/else](./Standard-Library:-if-else-if-else)
+* [Standard Library: repeat/break/continue](./Standard-Library:-repeat-break-continue)
+* [Standard Library: try/else try/catch/finally/raise](./Standard-Library:-try-else-try-catch-finally-raise)
+* [Standard Library: named block/exit block](./Standard-Library:-named-block-exit-block)
+* [Standard Library: Coroutine](./Standard-Library:-Coroutine)
+* [Standard Library: MISC](./Standard-Library:-MISC)
+* [Walking through: Calculating Shapes](./Walking-through:-Calculating-Shapes)
+* [Walking through: Unit Test](./Walking-through:-Unit-Test)
+* [Walking through: Yield Return](./Walking-through:-Yield-Return)
