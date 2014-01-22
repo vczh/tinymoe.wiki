@@ -2,7 +2,7 @@ Tinymoe is an English-like programming language. But Tinymoe does not contain th
 
 This tutorial contains the following sections:
 * Run and Tinymoe Program (will be finished after a host program is built)
-* [Hello, world!](./Hello,-world!)
+* [Hello, world!](https://github.com/vczh/tinymoe/wiki/Hello,-world!)
 * [Values, Symbols and Variables](https://github.com/vczh/tinymoe/wiki/Values,-Symbols-and-Variables)
 * [Expressions and Statements](https://github.com/vczh/tinymoe/wiki/Expressions-and-Statements)
 * [Manipulating Arrays](https://github.com/vczh/tinymoe/wiki/Manipulating-Arrays)
