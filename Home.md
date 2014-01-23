@@ -11,6 +11,7 @@ This tutorial contains the following sections:
 * [Types and Multiple Dispatching](https://github.com/vczh/tinymoe/wiki/Types-and-Multiple-Dispatching)
 * [Invoking External Function](https://github.com/vczh/tinymoe/wiki/Invoking-External-Function)
 * [Category](https://github.com/vczh/tinymoe/wiki/Category)
+* [Modules](https://github.com/vczh/tinymoe/wiki/Modules)
 * [State and Continuation](https://github.com/vczh/tinymoe/wiki/State-and-Continuation)
 * [Standard Library: If Else](https://github.com/vczh/tinymoe/wiki/Standard-Library-If-Else)
 * [Standard Library: Looping](https://github.com/vczh/tinymoe/wiki/Standard-Library-Looping)
