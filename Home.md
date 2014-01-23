@@ -10,6 +10,7 @@ This tutorial contains the following sections:
 * [Hello, world!](https://github.com/vczh/tinymoe/wiki/Hello,-world!)
 * [Values, Symbols and Variables](https://github.com/vczh/tinymoe/wiki/Values,-Symbols-and-Variables)
 * [Expressions and Statements](https://github.com/vczh/tinymoe/wiki/Expressions-and-Statements)
+* [Operators](https://github.com/vczh/tinymoe/wiki/Operators)
 * [Manipulating Arrays](https://github.com/vczh/tinymoe/wiki/Manipulating-Arrays)
 * [Phrases, Sentences and Blocks](https://github.com/vczh/tinymoe/wiki/Phrases,-Sentences-and-Blocks)
 * [Manipulating Functions](https://github.com/vczh/tinymoe/wiki/Manipulating-Functions)
