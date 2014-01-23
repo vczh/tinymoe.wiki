@@ -6,7 +6,7 @@ Tinymoe is design for DSL (Domain Specific Language) building and embedding, and
 * DSL User: Use the library from DSL Builders to write your application, e.g. workflow, game AI logic/story, scheduled job.
 
 This tutorial contains the following sections:
-* Run and Tinymoe Program (will be finished after a host program is built)
+* Run a Tinymoe Program (will be finished after a host program is built)
 * [Hello, world!](https://github.com/vczh/tinymoe/wiki/Hello,-world!)
 * [Values, Symbols and Variables](https://github.com/vczh/tinymoe/wiki/Values,-Symbols-and-Variables)
 * [Expressions and Statements](https://github.com/vczh/tinymoe/wiki/Expressions-and-Statements)
