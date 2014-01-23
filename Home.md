@@ -1,5 +1,10 @@
 Tinymoe is an English-like programming language. But Tinymoe does not contain the NLP (Natural Language Processing) technology, it is a real programming language, in which the code looks like an English paper.
 
+Tinymoe is design for DSL (Domain Specific Language) building and embedding, and for 3 kinds of users working together:
+* Host: Like VBA in Office, you can embed a script language with well designed libraries into your application.
+* DSL Builder: You can design a library to turn Tinymoe into a specific language for your domain.
+* DSL User: Use the library from DSL Builders to write your application, e.g. workflow, game AI logic/story, scheduled job.
+
 This tutorial contains the following sections:
 * Run and Tinymoe Program (will be finished after a host program is built)
 * [Hello, world!](https://github.com/vczh/tinymoe/wiki/Hello,-world!)
