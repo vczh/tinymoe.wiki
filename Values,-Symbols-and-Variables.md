@@ -53,10 +53,10 @@ phrase main
 	end
 end
 ```
-This programm will print nothing, because (spring = summer) is false.
+This programm will print nothing, because `spring = summer` is `false`.
 
 ####Objects
-An object is an instance of array or a custom type. Equality between two objects is different from literals and symbols. If you create two objects, say `a` and `b`, then `a = b` will always be false. But if you create an object and store it to two different variables, say `a` and `b`, then `a = b` will be true.
+An object is an instance of array or a custom type. Equality between two objects is different from literals and symbols. If you create two objects, say `a` and `b`, then `a = b` will always be `false`. But if you create an object and store it to two different variables, say `a` and `b`, then `a = b` will be `true`.
 ```
 module students and scores
 using standard library
