@@ -34,7 +34,7 @@ For details of operators, see [Operators](https://github.com/vczh/tinymoe/wiki/O
 * `case <expression>`
 * `case else`
 
-Invoking External Function:
+Invoking External Functions:
 * `redirect to <expression>`
 
 Creating or Modifying Variables:
