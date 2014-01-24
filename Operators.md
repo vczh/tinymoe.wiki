@@ -71,7 +71,7 @@ phrase main
 	set x to 1
 	print (sin x) + 1
 	print (sin x) squared
-	print ((1 + ((sin x) squared) + 2)
+	print (1 + ((sin x) squared)) + 2
 	print (sin x) + (1 squared)
 	print (operator a ADD b) * 2
 end
