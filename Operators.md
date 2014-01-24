@@ -77,7 +77,7 @@ phrase main
 end
 ```
 
-Operators are allowed to defined on user defined type using [Manipulating Functions](https://github.com/vczh/tinymoe/wiki/Manipulating-Functions). For example, if you want to define the `+` on your vector type, you can implement it as follows:
+Operators are allowed to defined on user defined type using [Multiple Dispatching](https://github.com/vczh/tinymoe/wiki/Types-and-Multiple-Dispatching). For example, if you want to define the `+` on your vector type, you can implement it as follows:
 ```
 module vector
 using standard library
