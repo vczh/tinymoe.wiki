@@ -6,7 +6,8 @@ Tinymoe has built-in functions for array:
 * `array of <list>` (This is from the standard library)
 
 So if we want to create a array storing (1, 2, 3, 4, 5), there are two way to do that:
-1. Using the `new array of`
+* 1. Using the `new array of`
+
 ```
 set numbers to new array of 5 items
 repeat with i from 1 to 5
@@ -15,7 +16,8 @@ end
 ```
 You should be noticed that **array index starts from 1**.
 
-2. Using the `array of`
+* 2. Using the `array of`
+
 ```
 set numbers to array of (1, 2, 3, 4, 5)
 ```
@@ -24,6 +26,7 @@ The second way is very convenient to create literal arrays. But if you don't kno
 
 After we have created an array, we may want to traverse this array and get those values. The two following samples both create an array of (1, ..., 10) and sum them:
 * 1. Using index
+
 ```
 set numbers to new array of 10 items
 repeat with i from 1 to length of array numbers
@@ -38,6 +41,7 @@ end
 `sum` should be 55 now.
 
 * 2. Using standard library functions
+
 ```
 set the numbers to array of (1, 2, 3, 4, 5, 6, 7, 8, 9, 10)
 
