@@ -161,6 +161,21 @@ If you don't read the deferred argument inside a sentence, the argument will nev
 
 ###Sentences and Reference Arguments
 
+If an argument begins with `assignable`, it becomes a reference argument. A reference argument can receive a variable. When you change the argument inside the sentence, the variable will also be changed. If the passed variable does not exist, a new variable will be created and initialized to `null`:
+```
+sentence add (value) to (assignable target)
+	set target to target + value	
+end
+
+phrase main
+	set x to 10
+	add 20 to x
+	print x
+end
+```
+
+You will get `30`.
+
 ###Blocks
 
 ###Blocks and Parameterized Bodies
