@@ -1,1 +1,121 @@
-.
+Tinymoe has three kinds of functions: phrase, sentence and block.
+
+###Phrases
+Phrases are functions that can return a value. Tinymoe wants you to process every return values of function calls, so calling a phrase cannot be a sentence, it should be an expression. If you don't understand the difference between expressions and sentences, you can read [Expressions and Statements](https://github.com/vczh/tinymoe/wiki/Expressions-and-Statements).
+
+Let's begin with a phrase without any argument:
+```
+phrase pi
+	set the result to 3.14
+end
+```
+
+Then you can use the following code to call this phrase and print the result:
+```
+print pi
+```
+
+Then you will get `3.14`.
+
+So how about a phrase with one argument? Let's define one:
+```
+phrase the number after (the number)
+	set the result to the number + 1
+end
+```
+
+Now we have a phrase for calculating "x+1". Calling this phrase is very similar to the definition:
+```
+print the number after 1
+```
+
+Then you will get `2`.
+
+So what about more arguments? Tinymoe still enable you to do that:
+```
+phrase sum from (first number) to (last number)
+	set the result to 0
+	repeat with the current number from first number to last number
+		add the current number to the result
+	end
+end
+```
+
+This is a sample which has already appeared several times before, which calculates `first number + (first number + 1) + ... + (last number - 1) + last number`. You may know how to call this phrase:
+```
+print sum from 1 to 100
+```
+
+Then you will get `5050`.
+
+You can put argument in wherever you want inside a pharse, but you cannot make an argument just following another one, like:
+```
+phrase this is wrong (a) (b)
+```
+
+###Variadic Argument
+In some situation we need to deal with arguments but we don't know how many of them. Tinymoe offered a simple way to do that:
+```
+phrase sum of (list those numbers)
+	set the result to 0
+	repeat with the number in those numbers
+		add the number to the result
+	end
+end
+```
+
+If an argument begins with `list`, it becomes an argument that can receive a list. So calling to this kind of phrase is a little different:
+```
+print sum of (1, 2, 3, 4, 5)
+```
+
+Then you will get `15`.
+
+The argument becomes an array inside the phrase. You can use the techniques in [Manipulating Arrays:](https://github.com/vczh/tinymoe/wiki/Manipulating-Arrays) to deal with it:
+```
+phrase the second number in (list numbers)
+	set the result of item 2 of array numbers
+end
+```
+
+So when you call:
+```
+print the second number in (6, 7, 8, 9, 10)
+```
+
+Then you will get `7`.
+
+###Function Referencing
+Arguments in phrases can also be functions. Tinymoe is not designed to be a functional programming language, so Tinymoe don't provide lambda expressions. But Tinymoe still have closure for doing [Coroutine](https://github.com/vczh/tinymoe/wiki/Standard-Library-Coroutine). Besides of closure, you can still pass a function as an argument to another function.
+
+First, you need to define an alias to a phrase:
+```
+phrase (x) is odd : odd number
+	set the result to x % 2 = 1
+end
+```
+
+When you use `odd number` in your code, it will no longer call the function, it is the function itself. Now you can design a phrase whose argument receives a function:
+```
+phrase sum of all (phrase (x) satisfies the condition) in (list those numbers)
+	set the result to 0
+	repeat with the number in those numbers
+		if the number satisfies the condition
+			add the number to the result
+		end
+	end
+end
+```
+
+When an argument begins with `phrase` or `sentence`, you can use it as a function. So the following code is valid:
+```
+print sum of all odd number in (1, 2, 3, 4, 5)
+```
+
+Then you will get `9`.
+
+###Sentence
+###Sentence and Lazy Argument
+###Sentence and Reference Argument
+###Block
+###Block and Parameterized Body
