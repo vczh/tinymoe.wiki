@@ -1,7 +1,7 @@
 Tinymoe has three kinds of functions: phrase, sentence and block.
 
 ###Phrases
-Phrases are functions that can return a value. Tinymoe wants you to process every return values of function calls, so calling a phrase cannot be a sentence, it should be an expression. If you don't understand the difference between expressions and sentences, you can read [Expressions and Statements](https://github.com/vczh/tinymoe/wiki/Expressions-and-Statements).
+Phrases are functions that can return a value. Tinymoe wants you to process every return values of function calls, so calling a phrase cannot be a statement, it should be an expression. If you don't understand the difference between expressions and statements, you can read [Expressions and Statements](https://github.com/vczh/tinymoe/wiki/Expressions-and-Statements).
 
 Let's begin with a phrase without any argument:
 ```
@@ -71,7 +71,7 @@ print sum of (1, 2, 3, 4, 5)
 
 Then you will get `15`.
 
-The argument becomes an array inside the phrase. You can use the techniques in [Manipulating Arrays:](https://github.com/vczh/tinymoe/wiki/Manipulating-Arrays) to deal with it:
+The argument becomes an array inside the phrase. You can use the techniques in [Manipulating Arrays](https://github.com/vczh/tinymoe/wiki/Manipulating-Arrays) to deal with it:
 ```
 phrase the second number in (list numbers)
 	set the result of item 2 of array numbers
@@ -107,7 +107,7 @@ phrase sum of all (phrase (x) satisfies the condition) in (list those numbers)
 end
 ```
 
-When an argument begins with `phrase` or `sentence`, you can use it as a function. So the following code is valid:
+When an argument begins with `phrase` or `sentence`, you can use it as a function. You can call these two phrases together like this:
 ```
 print sum of all odd number in (1, 2, 3, 4, 5)
 ```
