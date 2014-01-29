@@ -177,7 +177,7 @@ end
 You will get `30`.
 
 ###Blocks
-Blocks are a kind of sentence that can additionaly bring a block of code as one of the argument.
+Blocks are a kind of sentences that can additionaly bring a block of code as one of the argument.
 
 To define a block, the block name should begin with an **normal** argument receiving the body of the code as a function. For example:
 ```
@@ -214,9 +214,9 @@ end
 
 When an argument begins with `argument`, it means there is a room for the user to name one of the argument for the block body. This is not a real argument, this is a definition. So the code in the block cannot actually see `counter`.
 
-At the mean time, when you defined the body argument `sentence deal with (it)`, you are respponsible to keep the number of the argument equals to the number of all `argument` arguments.
+At the mean time, when you defined the body argument `sentence deal with (it)`, you are respponsible to keep the number of the arguments equals to the number of all `argument` arguments.
 
-Calling this block is similar, except that the caller need to define the name of the argument and embed it inside the calling code:
+Calling this block is similar as before, except that the caller need to define the name of the argument and embed it inside the calling code:
 ```
 repeat 3 times with the counter
 	print "I love Tinymoe " & the counter & " times!"
