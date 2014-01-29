@@ -114,8 +114,53 @@ print sum of all odd number in (1, 2, 3, 4, 5)
 
 Then you will get `9`.
 
-###Sentence
-###Sentence and Lazy Argument
-###Sentence and Reference Argument
-###Block
-###Block and Parameterized Body
+###Sentences
+Sentences are very similar to phrases, but calling a sentence can be a statement, because sentences are functions that don't return a value.
+
+And besides of `list`, sentences can use two kinds of new argument: `expression` and `assignable`.
+
+###Sentences and Deferred Arguments
+If an argument begins with `expression`, it becomes a deferred argument. That means, the argument is evaluated when the code inside the called sentence read this argument. For example:
+```
+phrase one
+	print "one"
+	set the result to 1
+end
+
+sentence print double (x)
+	print "double1"
+	print x + x
+end
+
+sentence print deferred double (expression x)
+	print "double2
+	print x + x
+end
+```
+
+When you call `print double one`, you will get
+```
+one
+double1
+2
+```
+
+But when you call `print deferred double one`, you will get
+```
+double2
+one
+one
+2
+```
+
+Because in `print deferred double one`, the argument receiving `one` is declared as `(expression x)`, so when you call this sentence, the evaluation of `one` has not started yet. The evaluation is passed to the sentence as an argument.
+
+Then in the `print deferred double` sentence, it read the argument `x` twice, so the expression `one` is evaluated twice.
+
+If you don't read the deferred argument inside a sentence, the argument will never be evaluated. This feature is useful when you need to decide the timing of the evaluation of arguments.
+
+###Sentences and Reference Arguments
+
+###Blocks
+
+###Blocks and Parameterized Bodies
