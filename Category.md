@@ -80,7 +80,7 @@ block (sentence body) else
 ...
 ```
 
-Then `else if` and `else` can be used right after `if` because of the `follow` configuration. `else if` and `else` cannot be used without `if` also because of the `follow` configuration. `if`, `else if` and `else` can be the last block in a block chain because of the `closable` configuration.
+Then `else if` and `else` can be used right after `if` and `else if` because of the `follow` configuration. `else if` and `else` cannot be used after `else` also because of the `follow` configuration. `if`, `else if` and `else` can be the last block in a block chain because of the `closable` configuration.
 
 The `follow` configuration require a block should be appear right after other blocks in the specified category. Multiple `follow` are allowed on a block.
 
