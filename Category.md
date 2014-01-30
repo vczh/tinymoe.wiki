@@ -82,7 +82,7 @@ block (sentence body) else
 
 Then `else if` and `else` can be used right after `if` and `else if` because of the `follow` configuration. `else if` and `else` cannot be used after `else` also because of the `follow` configuration. `if`, `else if` and `else` can be the last block in a block chain because of the `closable` configuration.
 
-The `follow` configuration require a block should be appear right after other blocks in the specified category. Multiple `follow` are allowed on a block.
+The `follow` configuration requires that a block should be appear right after other blocks in the specified category. Multiple `follow` are allowed on a block.
 
 If a block has a `follow` configuration, than `category (signal)` is required because a block should receive the return value from the previous block. For example:
 ```
@@ -99,8 +99,8 @@ end
 
 All four blocks, `if`, two `else if` and `else`, **are executed sequencially**. When `condition one` success, `if` should pass the imformation to the next `else if` to tell it to skip, and `else if` will tell the second `else if` to skip, and it will tell the last `else` to skip.
 
-A block can pass information to the next block by writing `the result` variable. A block can receive information from the previous block by `signal` variable specified in `category (signal)`.
+A block can pass information to the next block by writing the `the result` variable. A block can receive information from the previous block by the `signal` variable specified in `category (signal)`.
 
-If one of the previous block succeed, then the current `else if` should not evaluate both the condition and the variable. This is why else if uses `(expression condition)`.
+If one of the previous blocks succeed, then the current `else if` should not evaluate both the condition and the body. This is why else if uses `(expression condition)` (see [Phrases, Sentences and Blocks](https://github.com/vczh/tinymoe/wiki/Phrases,-Sentences-and-Blocks)).
 
-More explanation for `if` series blocks can be found in [Standard Library: If Else](https://github.com/vczh/tinymoe/wiki/Standard-Library-If-Else).
+More explanation for `if` block series can be found in [Standard Library: If Else](https://github.com/vczh/tinymoe/wiki/Standard-Library-If-Else).
