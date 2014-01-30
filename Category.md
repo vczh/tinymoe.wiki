@@ -101,6 +101,6 @@ All four blocks, `if`, two `else if` and `else`, **are executed sequencially**. 
 
 A block can pass information to the next block by writing the `the result` variable. A block can receive information from the previous block by the `signal` variable specified in `category (signal)`.
 
-If one of the previous blocks succeed, then the current `else if` should not evaluate both the condition and the body. This is why else if uses `(expression condition)` (see [Phrases, Sentences and Blocks](https://github.com/vczh/tinymoe/wiki/Phrases,-Sentences-and-Blocks)).
+If one of the previous blocks succeed, then the current `else if` should not evaluate both the condition and the body. This is why `else if` uses `(expression condition)` (see [Phrases, Sentences and Blocks](https://github.com/vczh/tinymoe/wiki/Phrases,-Sentences-and-Blocks)).
 
 More explanation for `if` block series can be found in [Standard Library: If Else](https://github.com/vczh/tinymoe/wiki/Standard-Library-If-Else).
