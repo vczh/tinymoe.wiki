@@ -12,10 +12,10 @@ end
 `x` and `y` are fields of type `vector`. Name of types and fields can be multiple token.
 
 There are two ways to create an object from type `vector`:
-* `new vector of ()` create a vector with x and y set to null.
+* `new vector of ()` create a vector with x and y set to `null`.
 * `new vector of (1, 2)` create a vector with x and y set to 1 and 2.
 
-When create an object from a type, you should provide values for all fields, or provide no value to make them all null. You are not allowed to provide only half of those fields.
+When create an object from a type, you should provide values for all fields, or provide no value to make them all `null`. You are not allowed to provide only half of those fields.
 
 You can use `field x of v` to get the x field in v. You can use `set field x of v to 10` to modify the x field in v. You can also use `v is vector` or `v is not vector` to determine is v an object created from type `vector` or not.
 
@@ -59,7 +59,7 @@ phrase area of (shape)
 end
 ```
 
-Sure, you can use `if shape is rectangle` to determine if `shape` is a `rectangle` and apply the right way of area calculating. But when you add more shapes, the code becomes complicated. And to the most important, this is **slow in performance**. Multiple dispatching is a extensible and fast way to do that:
+Sure, you can use `if shape is rectangle` to determine if `shape` is a `rectangle` and apply the right way of area calculating. But when you add more shapes, the code becomes complicated. And to the most important, this is **slow in performance**. Multiple dispatching is an extensible and fast way to do that:
 ```
 phrase area of (shape)
 	raise "This is not a shape."
