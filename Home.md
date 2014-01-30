@@ -14,7 +14,7 @@ This tutorial contains the following sections:
 * [Manipulating Arrays](https://github.com/vczh/tinymoe/wiki/Manipulating-Arrays)
 * [Phrases, Sentences and Blocks](https://github.com/vczh/tinymoe/wiki/Phrases,-Sentences-and-Blocks)
 * [Manipulating Functions](https://github.com/vczh/tinymoe/wiki/Manipulating-Functions)
-* ? [Types and Multiple Dispatching](https://github.com/vczh/tinymoe/wiki/Types-and-Multiple-Dispatching)
+* [Types and Multiple Dispatching](https://github.com/vczh/tinymoe/wiki/Types-and-Multiple-Dispatching)
 * [Invoking External Function](https://github.com/vczh/tinymoe/wiki/Invoking-External-Function)
 * ? [Category](https://github.com/vczh/tinymoe/wiki/Category)
 * ? [State and Continuation](https://github.com/vczh/tinymoe/wiki/State-and-Continuation)
