@@ -58,7 +58,7 @@ end
 
 But what about `else if` and `else`?
 
-To enable that, Tinymoe provide a feature called **block chain**. If you declare `if`, `else if` and `else` in the following way:
+To enable that, Tinymoe provides a feature called **block chain**. If you declare `if`, `else if` and `else` in the following way:
 ```
 category
 	start IFELSE if
