@@ -9,7 +9,7 @@ Expressions and statements are important concepts in a Tinymoe program. Expressi
 
 ####Unary/binary expressions
 * `-1` is an expression
-* `a + b` is an expression iif `a` and `b` are both expressions
+* `a + b` is an expression if `a` and `b` are both expressions
 For details of operators, see [Operators](https://github.com/vczh/tinymoe/wiki/Operators).
 
 ####Predefined functions for expressions
