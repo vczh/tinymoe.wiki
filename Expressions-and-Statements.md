@@ -28,7 +28,7 @@ For details of operators, see [Operators](https://github.com/vczh/tinymoe/wiki/O
 * `<expression> is not <type>`
 * `field <argument> of <expression>`
 
-####Predefined functions for statements
+#### Predefined functions for statements
 [If Else:](https://github.com/vczh/tinymoe/wiki/Standard-Library-If-Else)
 * `select <expression>`
 * `case <expression>`
