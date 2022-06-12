@@ -1,6 +1,6 @@
 Category is a way to limit the place of calling a specified block or sentence.
 
-###Category on Sentences
+### Category on Sentences
 Some sentences are only make sense to call in some blocks, like `break` and `repeat`. Multiple blocks can share the same category, and a sentence is allowed to be limited to use inside multiple categories of blocks.
 
 For example, if we want to limit that `break` can only be used inside `repeat`:
