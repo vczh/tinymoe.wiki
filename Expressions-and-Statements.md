@@ -46,7 +46,7 @@ Creating or Modifying Variables:
 [Manipulating Types:](https://github.com/vczh/tinymoe/wiki/Types-and-Multiple-Dispatching)
 * `set field <argument> of <expression> to <expression>`
 
-####Invoking User Defined Functions
+#### Invoking User Defined Functions
 In previous sections, you have already known how to define a function. For example, the following function sum from a to b:
 ```
 phrase sum from (first number) to (last number)
