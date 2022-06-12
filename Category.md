@@ -43,7 +43,7 @@ end
 
 **`inside` is not allowed on blocks, it is the only allowed configuration for sentences.**
 
-###Category on Blocks and Block Chains
+### Category on Blocks and Block Chains
 You can specify `follow` on blocks the build a block chain!
 
 For example, you can use block to build the `if` statement:
