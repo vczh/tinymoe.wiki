@@ -1,18 +1,18 @@
 Expressions and statements are important concepts in a Tinymoe program. Expressions consist of values, unary expressions, binary expressions and function calls. Statements are always function calls. The difference between function calls for expressions and statements is, expressions can only call phrases, statements can only call sentences and blocks.
 
-####Value as an expression
+#### Value as an expression
 * `1` is an expression.
 * `2.3` is an expression.
 * `null`, `true` and `false` are expressions.
 * `"Text"` is an expressions
 * Symbols are expressions.
 
-####Unary/binary expressions
+#### Unary/binary expressions
 * `-1` is an expression
 * `a + b` is an expression if `a` and `b` are both expressions
 For details of operators, see [Operators](https://github.com/vczh/tinymoe/wiki/Operators).
 
-####Predefined functions for expressions
+#### Predefined functions for expressions
 [Manipulating Functions:](https://github.com/vczh/tinymoe/wiki/Manipulating-Functions)
 * `<expression> of <list>`
 * `continuation <expression> of <list>`
