@@ -119,7 +119,7 @@ Sentences are very similar to phrases, but calling a sentence can be a statement
 
 And besides of `list`, sentences can use two kinds of new argument: `expression` and `assignable`.
 
-###Sentences and Deferred Arguments
+### Sentences and Deferred Arguments
 If an argument begins with `expression`, it becomes a deferred argument. That means, the argument is evaluated when the code inside the called sentence read this argument. For example:
 ```
 phrase one
