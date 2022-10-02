@@ -5,10 +5,10 @@ There are 3 kinds of data
 * Symbols
 * Objects
 
-####Literals
+#### Literals
 Literals are constant numbers and strings. `1` is a literal of `integer`. `1.2` is a literal of `float`. `"Text"` is a literal of `string`.
 
-####Symbols
+#### Symbols
 Symbols are constants using a name. Like `true` and `false` is a symbol of `boolean`. `null` represents nothing, is it doesn't belong to any type. You can define your own symbol, but you cannot give them a type. **The type of a user defined symbol is always `symbol`**. For example:
 ```
 module seasons
@@ -55,7 +55,7 @@ end
 ```
 This programm will print nothing, because `spring = summer` is `false`.
 
-####Objects
+#### Objects
 An object is an instance of array or a custom type. Equality between two objects is different from literals and symbols. If you create two objects, say `a` and `b`, then `a = b` will always be `false`. But if you create an object and store it to two different variables, say `a` and `b`, then `a = b` will be `true`.
 ```
 module students and scores
@@ -88,7 +88,7 @@ phrase main
 end
 ```
 
-####Variables
+#### Variables
 You can create a variable anywhere by using `set <variable name> to <value>`. If you call it on an existing variable, you will change the variable to a new value.
 ```
 module variables
