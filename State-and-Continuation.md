@@ -11,7 +11,7 @@ If you have read [Manipulating Functions](https://github.com/vczh/tinymoe/wiki/M
 
 The declaration introduces two new variables. You can read and write fields of them. But **changing these variables to reference to a new object does not work**.
 
-###State
+### State
 `state` is a variable storing extra information of the control flow event that is happening. The type of `state` is always:
 ```
 type continuation state
@@ -49,7 +49,7 @@ When there is no happening control flow event, the `flag`, `argument` and `conti
 
 If the `continuation` field is not null, it should be a continuation.
 
-###Continuation
+### Continuation
 Continuations are only accessable in sentences with `cps (state) (continuation)`. If the `continuation` field of the `state` variable is not null, then the original value should comes from a cps sentence.
 
 Continuation means "the next step". That means, if the following code is executing:
@@ -79,7 +79,7 @@ If you get the `state` and `continuation`, you can implement any control flow th
 * [Standard Library: Trap](https://github.com/vczh/tinymoe/wiki/Standard-Library-Trap)
 * [Standard Library: Coroutine](https://github.com/vczh/tinymoe/wiki/Standard-Library-Coroutine)
 
-###Notice
+### Notice
 Dealing with continuation is not difficult, but it is complicated. You should follow all rules that are described in the two links before. **Standard library functions are always your first choice**. You don't want to invent strange things. If you really want to invent your own pattern of using continuation, make sure that your code is compatible with those standard library things, like try-catch and coroutine.
 
 You are suggested to use standard library functions for `state` and `continuation`, if possible.
