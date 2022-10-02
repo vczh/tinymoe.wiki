@@ -2,7 +2,7 @@ There are only two predefined functions for invoking functions:
 * `<expression> of <list>`
 * `continuation <expression> of <list>`
 
-###Calling a Function
+### Calling a Function
 There are two way to get a function as a value.
 
 The first way is the function alias. When you give an alias to a function, you have the power to reference this function without calling it:
@@ -58,7 +58,7 @@ end
 
 `call <expression>` is a standard library function, which evaluate an expression and throw away the result. Because `<expression> of <list>` is an expression, which means that it cannot be a statement.
 
-###Calling a Continuation
+### Calling a Continuation
 
 The detail of continuation is described in [State and Continuation](https://github.com/vczh/tinymoe/wiki/State-and-Continuation).
 
