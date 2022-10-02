@@ -1,6 +1,6 @@
 Tinymoe can define types.
 
-###Define a Type
+### Define a Type
 User defined type is a tuple, with names for each item. For example, we can define a type storing a vector:
 ```
 type vector
@@ -19,7 +19,7 @@ When create an object from a type, you should provide values for all fields, or 
 
 You can use `field x of v` to get the x field in v. You can use `set field x of v to 10` to modify the x field in v. You can also use `v is vector` or `v is not vector` to determine is v an object created from type `vector` or not.
 
-###Inheritance
+### Inheritance
 A user defined type is allowed to derived from another type. If `cat` derived from `animal`, that means `cat` is a subset of `animal`, and `cat` automatically contains fields that defined in `animal`.
 ```
 type animal
@@ -36,7 +36,7 @@ When you create a cat `c`, both `c is cat` and `c is animal` are true, because `
 
 If you don't specify a parent type, then it is by default `object`. So `animal` derived from `object`.
 
-###Multiple Dispatching
+### Multiple Dispatching
 When you have a big tree of type deriving, using `<expression> is <type>` or `<expression> is not <type>` will turn your code into garbage. So Tinymoe provide a powerful techniques called **Multiple Dispatching**. For example, you create types for each shape, and want to provide a function to calcuate areas:
 ```
 type rectangle
@@ -102,7 +102,7 @@ And then crashes because of the exception `"This is not a shape."` Details about
 
 **All phrases, sentences and blocks can be root functions**.
 
-###Multiple Dispatching for Multiple Arguments
+### Multiple Dispatching for Multiple Arguments
 You can specify types for more than one argument. For example:
 ```
 phrase (a) and (b) are the same shape
@@ -124,5 +124,5 @@ end
 
 This function can be used to determine if two value are the same shape or not.
 
-###Multiple Dispatching across Modules
+### Multiple Dispatching across Modules
 Multiple dispatch cases can be defined in different module, the only requirement is that, the file containing those cases should be able to access the multiple dispatch root function by correctly specify the `using` list.
