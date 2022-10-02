@@ -1,6 +1,6 @@
 Tinymoe has three kinds of functions: phrase, sentence and block.
 
-###Phrases
+### Phrases
 Phrases are functions that can return a value. Tinymoe wants you to process every return values of function calls, so calling a phrase cannot be a statement, it should be an expression. If you don't understand the difference between expressions and statements, you can read [Expressions and Statements](https://github.com/vczh/tinymoe/wiki/Expressions-and-Statements).
 
 Let's begin with a phrase without any argument:
@@ -53,7 +53,7 @@ You can put argument in wherever you want inside a pharse, but you cannot make a
 phrase this is wrong (a) (b)
 ```
 
-###Variadic Argument
+### Variadic Argument
 In some situation we need to deal with arguments but we don't know how many of them. Tinymoe offered a simple way to do that:
 ```
 phrase sum of (list those numbers)
@@ -85,7 +85,7 @@ print the second number in (6, 7, 8, 9, 10)
 
 Then you will get `7`.
 
-###Function Referencing
+### Function Referencing
 Arguments in phrases can also be functions. Tinymoe is not designed to be a functional programming language, so Tinymoe don't provide lambda expressions. But Tinymoe still have closure for doing [Coroutine](https://github.com/vczh/tinymoe/wiki/Standard-Library-Coroutine). Besides of closure, you can still pass a function as an argument to another function.
 
 First, you need to define an alias to a phrase:
@@ -114,7 +114,7 @@ print sum of all odd number in (1, 2, 3, 4, 5)
 
 Then you will get `9`.
 
-###Sentences
+### Sentences
 Sentences are very similar to phrases, but calling a sentence can be a statement, because sentences are functions that don't return a value.
 
 And besides of `list`, sentences can use two kinds of new argument: `expression` and `assignable`.
@@ -159,7 +159,7 @@ Then in the `print deferred double` sentence, it read the argument `x` twice, so
 
 If you don't read the deferred argument inside a sentence, the argument will never be evaluated. This feature is useful when you need to decide the timing of the evaluation of arguments.
 
-###Sentences and Reference Arguments
+### Sentences and Reference Arguments
 
 If an argument begins with `assignable`, it becomes a reference argument. A reference argument can receive a variable. When you change the argument inside the sentence, the variable will also be changed. If the passed variable does not exist, a new variable will be created and initialized to `null`:
 ```
@@ -176,7 +176,7 @@ end
 
 You will get `30`.
 
-###Blocks
+### Blocks
 Blocks are a kind of sentences that can additionaly bring a block of code as one of the argument.
 
 To define a block, the block name should begin with an **normal** argument receiving the body of the code as a function. For example:
@@ -202,7 +202,7 @@ I love Tinymoe!
 I love Tinymoe!
 ```
 
-###Blocks and Parameterized Bodies
+### Blocks and Parameterized Bodies
 Tinymoe allow you to provide arguments when calling the block body. For example:
 ```
 block (sentence deal with (it)) repeat (number) times with (argument counter)
